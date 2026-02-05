@@ -1,4 +1,4 @@
-package jsp.springboot;
+package jsp.springboot.entity;
 
 import java.time.LocalDate;
 
